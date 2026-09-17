@@ -280,6 +280,10 @@
     .xe9uy6x.xe9uy6x:hover {
       background-color: var(--color-overlay-hover);
     }
+
+    .x1pv5knc.x1pv5knc:active {
+      background-color: var(--color-overlay-pressed);
+    }
   }
 }
 
